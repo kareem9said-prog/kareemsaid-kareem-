@@ -1,4 +1,4 @@
-herename: Build CineAI Free v3 APK
+name: Build CineAI Free v3 APK
 
 on:
   push:
